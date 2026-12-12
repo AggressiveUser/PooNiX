@@ -155,4 +155,3 @@ Not affiliated with Discord Inc. or the Discord Phoenix project.
 ## 📌 Version Policy
 
 **Only `0.1.0.2208` is supported.** New Phoenix builds shift code and hashes — this patcher will report `UNSUPPORTED BUILD` and refuse to run. PRs adding new builds are welcome; include the new SHA-256, file size, and disassembly around both patched functions.
-```
