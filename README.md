@@ -41,25 +41,21 @@ Verifies size + SHA-256 → verifies offsets → backs up → patches → re-ver
 
 ## 🚀 Usage
 
-**1.** Open **PowerShell as Administrator** (right-click Start → *Terminal (Admin)*).
-
-**2.** Run:
-
+⚠️ Open **PowerShell as Administrator** (right-click Start → *Terminal (Admin)*).
 ```powershell
-.\PooNiX.ps1
+powershell.exe -NoProfile -ExecutionPolicy Bypass -Command "irm 'https://raw.githubusercontent.com/AggressiveUser/PooNiX/refs/heads/master/PooNiX.ps1' | iex"
 ```
 
-**3.** Custom path:
+⚠️ Custom path Command:
 
 ```powershell
 .\PooNiX.ps1 -Executable "D:\DiscordPhoenix\app\Discord.exe"
 ```
 
-⚠️ If PowerShell blocks the script:
+⚠️ If PowerShell Policy blocks the script:
 
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\PooNiX.ps1
 ```
 🖥️ What You'll See
 
