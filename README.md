@@ -46,25 +46,25 @@ Verifies size + SHA-256 → verifies offsets → backs up → patches → re-ver
 **2.** Run:
 
 ```powershell
-.\Patcher.ps1
+.\PooNiX.ps1
 ```
 
 **3.** Custom path:
 
 ```powershell
-.\Patcher.ps1 -Executable "D:\DiscordPhoenix\app\Discord.exe"
+.\PooNiX.ps1 -Executable "D:\DiscordPhoenix\app\Discord.exe"
 ```
 
 ⚠️ If PowerShell blocks the script:
 
 ```powershell
 Set-ExecutionPolicy -Scope Process -ExecutionPolicy Bypass
-.\Patcher.ps1
+.\PooNiX.ps1
 ```
 🖥️ What You'll See
 
 ```powershell
-PS C:\Users\AggressiveUser\Desktop> .\Patcher.ps1
+PS C:\Users\AggressiveUser\Desktop> .\PooNiX.ps1
     ____              _   ___ _  __
    / __ \____  ____  / | / (_) |/ /
   / /_/ / __ \/ __ \/  |/ / /|   /
